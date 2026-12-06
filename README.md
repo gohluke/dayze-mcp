@@ -2,7 +2,7 @@
 
 # Dayze MCP
 
-[![CI](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml) [![Dayze MCP server on Glama](https://glama.ai/mcp/servers/gohluke/dayze-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gohluke/dayze-mcp)
 
 **Give your AI the context of your real life: your people, plans and memories.**
 
@@ -101,6 +101,15 @@ npm start
 **With a key:** inject `DAYZE_API_KEY` into the process using your client's secret/environment configuration. Use an existing `dayze_k_…` key with the least permissions needed. Do not put the key in this repository, a command argument, issue, screenshot or chat. The adapter forwards it as a Bearer header only to the fixed `https://dayze.com/api/mcp` endpoint. It lists the live tools allowed by that key, preserves pagination and reports discovery errors instead of silently claiming private tools are available.
 
 The adapter does **not** implement an OAuth login flow or persist tokens. Use a direct hosted connection for OAuth. It has a 30-second deadline per upstream request, makes no automatic tool-call retries and does not implement x402 payments. A timeout can leave a write's outcome uncertain: inspect Dayze before retrying, and reuse the original idempotency key when the tool supports one.
+
+## Try it on Glama
+
+Dayze MCP is listed on [Glama](https://glama.ai/mcp/servers/gohluke/dayze-mcp). There you can:
+
+- browse the server's tools and check its quality score
+- test the server online with [MCP Inspector](https://glama.ai/mcp/inspector)
+
+Without signing in, only the public tools are available.
 
 ## How it fits together
 
