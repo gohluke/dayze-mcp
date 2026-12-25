@@ -2,6 +2,8 @@
 
 # Dayze MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gohluke-dayze-mcp-78faeb48/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gohluke-dayze-mcp-78faeb48)
+
 [![CI](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/gohluke/dayze-mcp/actions/workflows/ci.yml) [![Dayze MCP server on Glama](https://glama.ai/mcp/servers/gohluke/dayze-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gohluke/dayze-mcp)
 
 **Give your AI the context of your real life: your people, plans and memories.**
